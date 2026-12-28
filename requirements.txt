@@ -1,0 +1,4 @@
+pyserial>=3.5,<4
+openai>=1.66,<3
+sounddevice>=0.5,<1
+numpy>=1.26,<3
